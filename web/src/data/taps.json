@@ -30,19 +30,21 @@
   "disponible": true
  },
  {
-  "nombre": "Hazy IPA",
-  "estilo": "Hazy IPA",
+  "nombre": "Hazy Dreams",
+  "estilo": "NEIPA",
   "color": "#f0c95a",
-  "cerveceria": "Rámuri",
+  "cerveceria": "Madueño",
   "origen": "Tijuana, B.C.",
-  "abv": "6.2%",
+  "abv": "7%",
   "ibu": "",
-  "precioCh": 125,
-  "precioG": 145,
-  "badges": [],
-  "descripcion": "Rámuri nos entrega una IPA de perfil moderno con un cuerpo ligero y brillante. Destaca por sus notas a piña y melón maduro, con un carácter menos denso que una NEIPA tradicional, lo que la hace sumamente ágil en paladar. Una opción equilibrada para quienes buscan aroma frutal sin una saturación de cuerpo.",
+  "precioCh": 145,
+  "precioG": 165,
+  "badges": [
+   "Nueva"
+  ],
+  "descripcion": "Citra, Amarillo y Mosaic se encuentran en Hazy Dreams, una NEIPA de Madueño hecha en Tijuana. Tres lúpulos protagonistas para acompañar una buena charla y descubrir lo nuevo de nuestra barra.",
   "num": 3,
-  "disponible": false
+  "disponible": true
  },
  {
   "nombre": "Hops on Board",
@@ -131,7 +133,7 @@
   "precioCh": null,
   "precioG": 95,
   "badges": [],
-  "disponible": true,
+  "disponible": false,
   "descripcion": "Märzen de la casa hecha con Tebana: lager de color cobre, aroma a malta tostada y caramelo, cuerpo medio y final limpio y seco. La clásica lager de malta, lista para el otoño."
  },
  {

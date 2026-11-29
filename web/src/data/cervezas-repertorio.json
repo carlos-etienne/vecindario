@@ -1707,5 +1707,18 @@
   "precioG": 145,
   "badges": [],
   "descripcion": "Cítricos y resina al frente: Hops on Board de Falling Piano apuesta por el carácter clásico del lúpulo en una Double IPA de 8.5%. Una cerveza intensa y expresiva para quienes disfrutan las IPAs de la vieja escuela y buscan que el lúpulo sea protagonista en cada trago."
+ },
+ {
+  "nombre": "Hazy Dreams",
+  "estilo": "NEIPA",
+  "color": "#f0c95a",
+  "cerveceria": "Madueño",
+  "origen": "Tijuana, B.C.",
+  "abv": "7%",
+  "ibu": "",
+  "precioCh": 145,
+  "precioG": 165,
+  "badges": [],
+  "descripcion": "Citra, Amarillo y Mosaic se encuentran en Hazy Dreams, una NEIPA de Madueño hecha en Tijuana. Tres lúpulos protagonistas para acompañar una buena charla y descubrir lo nuevo de nuestra barra."
  }
 ]
