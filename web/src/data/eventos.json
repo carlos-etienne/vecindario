@@ -192,5 +192,43 @@
         "d": "Te esperamos el jueves 5 de noviembre desde las 5:00 PM en Av. Teopanzolco 665, Col. Reforma, Cuernavaca. Escríbenos por WhatsApp para reservar."
       }
     ]
+  },
+  {
+    "slug": "velvet-rock-80s-90s-2026",
+    "fecha": "SÁB 5 DIC",
+    "dia": 5,
+    "dow": "SÁB",
+    "mes": "DIC",
+    "img": "velvet-5dic-2026.jpg",
+    "alt": "Cartel de Velvet en Vecindario Beer Garden: rock en vivo, tributo a los 80s y 90s, sábado 5 de diciembre a las 7:30 PM, cover $100 MXN",
+    "tag": "Rock en vivo",
+    "titulo": "Rock en Vivo: Velvet (Tributo a los 80s y 90s)",
+    "meta": "Sábado 5 de diciembre de 2026 · 7:30 PM · Cover $100 MXN",
+    "descripcion": "Velvet en vivo con lo mejor del rock de los 80s y 90s, cerveza artesanal de barril y menú de cocina. Reservaciones por redes sociales y WhatsApp.",
+    "descripcionLarga": "Acompáñanos este sábado 5 de diciembre a una noche de rock en vivo en Vecindario Beer Garden. La banda Velvet presentará un recorrido musical con lo mejor del rock de las décadas de los 80s y 90s, acompañado de nuestra selección de cervezas artesanales de barril y menú de cocina. Reservaciones de mesa disponibles a través de nuestras redes sociales y WhatsApp.",
+    "startDate": "2026-12-05T19:30:00-06:00",
+    "schemaName": "Rock en Vivo: Velvet (Tributo a los 80s y 90s)",
+    "cupoLimitado": false,
+    "ctaLabel": "Reservar mesa por WhatsApp",
+    "ctaTexto": "Hola, quiero reservar una mesa para Velvet, tributo a los 80s y 90s, el sábado 5 de diciembre de 2026 a las 7:30 PM.",
+    "resumenTitulo": "Una noche de rock con Velvet",
+    "resumen": [
+      {
+        "t": "Rock de los 80s y 90s",
+        "d": "Velvet en vivo con un recorrido por lo mejor del rock de ambas décadas, el sábado 5 de diciembre a las 7:30 PM."
+      },
+      {
+        "t": "Cover $100 MXN",
+        "d": "Entrada al evento de rock en vivo en Vecindario Beer Garden."
+      },
+      {
+        "t": "Cerveza y cocina",
+        "d": "Disfruta nuestra selección de cervezas artesanales de barril y el menú de cocina durante la noche."
+      },
+      {
+        "t": "Reserva tu mesa",
+        "d": "Reservaciones a través de nuestras redes sociales y WhatsApp. Te esperamos en Av. Teopanzolco 665, Col. Reforma, Cuernavaca, Morelos."
+      }
+    ]
   }
 ]
