@@ -123,18 +123,20 @@
  },
  {
   "num": 9,
-  "nombre": "Märzen",
-  "estilo": "Märzen",
-  "color": "#8a4d1e",
-  "cerveceria": "Vecindario (colab. Tebana)",
-  "origen": "Morelos",
-  "abv": "6%",
+  "nombre": "Cream Stout",
+  "estilo": "Cream Stout",
+  "color": "#2e1b10",
+  "cerveceria": "St. Peter's",
+  "origen": "Suffolk, Inglaterra",
+  "abv": "6.5%",
   "ibu": "",
-  "precioCh": null,
-  "precioG": 95,
-  "badges": [],
-  "disponible": false,
-  "descripcion": "Märzen de la casa hecha con Tebana: lager de color cobre, aroma a malta tostada y caramelo, cuerpo medio y final limpio y seco. La clásica lager de malta, lista para el otoño."
+  "precioCh": 135,
+  "precioG": 160,
+  "badges": [
+   "Nueva"
+  ],
+  "disponible": true,
+  "descripcion": "Café, vainilla y chocolate se encuentran en esta stout inglesa, oscura y aterciopelada. Su textura suave y cremosa envuelve el paladar y acompaña un sabor intenso, para disfrutarla despacio."
  },
  {
   "nombre": "APA",

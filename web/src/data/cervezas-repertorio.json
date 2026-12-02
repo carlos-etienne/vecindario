@@ -1720,5 +1720,18 @@
   "precioG": 165,
   "badges": [],
   "descripcion": "Citra, Amarillo y Mosaic se encuentran en Hazy Dreams, una NEIPA de Madueño hecha en Tijuana. Tres lúpulos protagonistas para acompañar una buena charla y descubrir lo nuevo de nuestra barra."
+ },
+ {
+  "nombre": "Cream Stout",
+  "estilo": "Cream Stout",
+  "color": "#2e1b10",
+  "cerveceria": "St. Peter's",
+  "origen": "Suffolk, Inglaterra",
+  "abv": "6.5%",
+  "ibu": "",
+  "precioCh": 135,
+  "precioG": 160,
+  "badges": [],
+  "descripcion": "Café, vainilla y chocolate se encuentran en esta stout inglesa, oscura y aterciopelada. Su textura suave y cremosa envuelve el paladar y acompaña un sabor intenso, para disfrutarla despacio."
  }
 ]
