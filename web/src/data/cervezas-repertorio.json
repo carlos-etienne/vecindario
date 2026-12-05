@@ -1733,5 +1733,18 @@
   "precioG": 160,
   "badges": [],
   "descripcion": "Café, vainilla y chocolate se encuentran en esta stout inglesa, oscura y aterciopelada. Su textura suave y cremosa envuelve el paladar y acompaña un sabor intenso, para disfrutarla despacio."
+ },
+ {
+  "nombre": "Superlager",
+  "cerveceria": "Hércules",
+  "origen": "Querétaro",
+  "estilo": "Lager extra amarga",
+  "abv": "4.9%",
+  "color": "#f2d94f",
+  "ibu": "",
+  "precioCh": 95,
+  "precioG": 115,
+  "badges": [],
+  "descripcion": "Ligera y refrescante, pero con un amargor que se hace notar. Elaborada con arroz de Morelos y lúpulos alemanes y checos, Superlager deja un sabor persistente que invita a seguir disfrutándola."
  }
 ]

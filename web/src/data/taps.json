@@ -62,19 +62,19 @@
   "disponible": true
  },
  {
-  "nombre": "Pianito",
-  "estilo": "Light Lager",
+  "nombre": "Superlager",
+  "estilo": "Lager extra amarga",
   "color": "#f2d94f",
-  "cerveceria": "Falling Piano",
-  "origen": "Ciudad de México",
-  "abv": "3.8%",
+  "cerveceria": "Hércules",
+  "origen": "Querétaro",
+  "abv": "4.9%",
   "ibu": "",
-  "precioCh": 85,
-  "precioG": 95,
+  "precioCh": 95,
+  "precioG": 115,
   "badges": [],
-  "descripcion": "Una lager ligera y refrescante, de perfil suave y bajo contenido de alcohol. Una opción para quienes buscan una cerveza sencilla y fácil de beber.",
+  "descripcion": "Ligera y refrescante, pero con un amargor que se hace notar. Elaborada con arroz de Morelos y lúpulos alemanes y checos, Superlager deja un sabor persistente que invita a seguir disfrutándola.",
   "num": 5,
-  "disponible": false
+  "disponible": true
  },
  {
   "num": 6,
