@@ -78,18 +78,18 @@
  },
  {
   "num": 6,
-  "nombre": "Pils",
-  "estilo": "German Pilsner",
-  "color": "#f1d44b",
+  "nombre": "Edel",
+  "estilo": "Festbier",
+  "color": "#f2d94f",
   "cerveceria": "ABK",
   "origen": "Alemania",
-  "abv": "5%",
+  "abv": "5.8%",
   "ibu": "",
   "precioCh": 90,
   "precioG": 110,
   "badges": [],
   "disponible": true,
-  "descripcion": "Cerveza de estilo pilsner bávara, clara y dorada, con burbujas finas y una espuma blanca persistente. Su aroma es delicado, con notas herbales, florales y un toque cítrico gracias al lúpulo noble. En boca es seca, fresca y con un amargor elegante que la hace muy bebible. El balance entre la malta ligera y el perfil lupulado le otorgan una personalidad limpia y tradicional."
+  "descripcion": "Cerveza rubia dorada, de espuma blanca, que refleja la tradición cervecera bávara. Suave y balanceada, con notas a pan blanco, malta dulce y un toque floral del lúpulo noble. De cuerpo medio y carbonatación viva, “Edel” es una lager elegante y refrescante, ideal para quienes disfrutan de cervezas clásicas con carácter."
  },
  {
   "nombre": "Coffee IPA",
