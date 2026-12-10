@@ -1746,5 +1746,18 @@
   "precioG": 115,
   "badges": [],
   "descripcion": "Ligera y refrescante, pero con un amargor que se hace notar. Elaborada con arroz de Morelos y lúpulos alemanes y checos, Superlager deja un sabor persistente que invita a seguir disfrutándola."
+ },
+ {
+  "nombre": "Prieta",
+  "estilo": "English Porter",
+  "color": "#452916",
+  "cerveceria": "Bichola",
+  "origen": "Mazatlán, Sinaloa",
+  "abv": "5%",
+  "ibu": "",
+  "precioCh": 110,
+  "precioG": 135,
+  "badges": [],
+  "descripcion": "El tostado y un suave recuerdo a chocolate se encuentran en esta porter de Bichola. De intensidad moderada, invita a disfrutar con calma su cuerpo y su espuma."
  }
 ]

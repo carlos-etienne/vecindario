@@ -107,19 +107,19 @@
   "disponible": true
  },
  {
-  "nombre": "Cuervayork",
-  "estilo": "Robust Porter",
+  "nombre": "Prieta",
+  "estilo": "English Porter",
   "color": "#452916",
-  "cerveceria": "Ícono",
-  "origen": "Mexicali, B.C.",
-  "abv": "7%",
+  "cerveceria": "Bichola",
+  "origen": "Mazatlán, Sinaloa",
+  "abv": "5%",
   "ibu": "",
-  "precioCh": 85,
-  "precioG": 95,
+  "precioCh": 110,
+  "precioG": 135,
   "badges": [],
-  "descripcion": "Esta robusta porter de 7% destaca por su cuerpo medio-alto y una compleja combinación de sabores tostados que evocan chocolate amargo y café. Su final suave y ligeramente dulce equilibra las notas intensas, ofreciendo una experiencia redonda y reconfortante. Galardonada con medalla de oro en la categoría Robust Porter en la Copa Cervecera del Pacífico 2025, Cuervayork es un tributo al carácter fuerte de Mexicali.",
+  "descripcion": "El tostado y un suave recuerdo a chocolate se encuentran en esta porter de Bichola. De intensidad moderada, invita a disfrutar con calma su cuerpo y su espuma.",
   "num": 8,
-  "disponible": false
+  "disponible": true
  },
  {
   "num": 9,
