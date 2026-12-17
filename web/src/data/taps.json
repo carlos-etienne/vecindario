@@ -139,18 +139,18 @@
   "descripcion": "Café, vainilla y chocolate se encuentran en esta stout inglesa, oscura y aterciopelada. Su textura suave y cremosa envuelve el paladar y acompaña un sabor intenso, para disfrutarla despacio."
  },
  {
-  "nombre": "APA",
-  "estilo": "American Pale Ale",
-  "color": "#c0561f",
-  "cerveceria": "Chicatana",
-  "origen": "Ocotepec, Cuernavaca, Morelos",
-  "abv": "5.7%",
-  "ibu": "45–50",
-  "precioCh": 90,
-  "precioG": 110,
+  "nombre": "Ráfaga",
+  "estilo": "Pale Ale",
+  "color": "#d9951e",
+  "cerveceria": "Hércules",
+  "origen": "Querétaro",
+  "abv": "5%",
+  "ibu": "",
+  "precioCh": 115,
+  "precioG": 145,
   "badges": [],
-  "descripcion": "De color naranja traslúcido y espuma marfil, esta APA de Ocotepec combina aromas cítricos y de fruta tropical con notas de caramelo. Su cuerpo medio-ligero y dulzor maltoso acompañan un amargor pronunciado que le da carácter.",
+  "descripcion": "Turbia y refrescante, Ráfaga reúne notas cítricas y tropicales con un amargor que se hace notar. Una Pale Ale de Hércules de 5% para quienes disfrutan del carácter del lúpulo sin buscar una cerveza de alta graduación.",
   "num": 10,
-  "disponible": false
+  "disponible": true
  }
 ]

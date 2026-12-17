@@ -1759,5 +1759,18 @@
   "precioG": 135,
   "badges": [],
   "descripcion": "El tostado y un suave recuerdo a chocolate se encuentran en esta porter de Bichola. De intensidad moderada, invita a disfrutar con calma su cuerpo y su espuma."
+ },
+ {
+  "nombre": "Ráfaga",
+  "estilo": "Pale Ale",
+  "color": "#d9951e",
+  "cerveceria": "Hércules",
+  "origen": "Querétaro",
+  "abv": "5%",
+  "ibu": "",
+  "precioCh": 115,
+  "precioG": 145,
+  "badges": [],
+  "descripcion": "Turbia y refrescante, Ráfaga reúne notas cítricas y tropicales con un amargor que se hace notar. Una Pale Ale de Hércules de 5% para quienes disfrutan del carácter del lúpulo sin buscar una cerveza de alta graduación."
  }
 ]
