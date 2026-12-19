@@ -1772,5 +1772,18 @@
   "precioG": 145,
   "badges": [],
   "descripcion": "Turbia y refrescante, Ráfaga reúne notas cítricas y tropicales con un amargor que se hace notar. Una Pale Ale de Hércules de 5% para quienes disfrutan del carácter del lúpulo sin buscar una cerveza de alta graduación."
+ },
+ {
+  "nombre": "Santa’s Red",
+  "estilo": "Imperial Red Ale",
+  "color": "#c0561f",
+  "cerveceria": "Insurgente",
+  "origen": "Tijuana, B.C.",
+  "abv": "9%",
+  "ibu": "",
+  "precioCh": 140,
+  "precioG": 165,
+  "badges": [],
+  "descripcion": "De carácter maltoso, Santa’s Red reúne notas de caramelo y toffee con matices de avellana, chocolate y melaza. Una ale navideña de sabor profundo, para disfrutar despacio y descubrir sus distintos matices."
  }
 ]

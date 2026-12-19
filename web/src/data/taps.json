@@ -92,19 +92,21 @@
   "descripcion": "Cerveza rubia dorada, de espuma blanca, que refleja la tradición cervecera bávara. Suave y balanceada, con notas a pan blanco, malta dulce y un toque floral del lúpulo noble. De cuerpo medio y carbonatación viva, “Edel” es una lager elegante y refrescante, ideal para quienes disfrutan de cervezas clásicas con carácter."
  },
  {
-  "nombre": "Coffee IPA",
-  "estilo": "Coffee IPA",
-  "color": "#d9951e",
-  "cerveceria": "Falling Piano",
-  "origen": "Ciudad de México",
-  "abv": "6%",
+  "nombre": "Santa’s Red",
+  "estilo": "Imperial Red Ale",
+  "color": "#c0561f",
+  "cerveceria": "Insurgente",
+  "origen": "Tijuana, B.C.",
+  "abv": "9%",
   "ibu": "",
-  "precioCh": 110,
-  "precioG": 135,
-  "badges": [],
-  "descripcion": "Una IPA con café que reúne dos mundos en un mismo vaso: el carácter del lúpulo y el del café, con 6% de alcohol.",
+  "precioCh": 140,
+  "precioG": 165,
+  "badges": [
+   "Nueva"
+  ],
+  "descripcion": "De carácter maltoso, Santa’s Red reúne notas de caramelo y toffee con matices de avellana, chocolate y melaza. Una ale navideña de sabor profundo, para disfrutar despacio y descubrir sus distintos matices.",
   "num": 7,
-  "disponible": false
+  "disponible": true
  },
  {
   "nombre": "Prieta",
