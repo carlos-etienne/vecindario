@@ -1,18 +1,18 @@
 [
  {
-  "nombre": "Macanuda",
-  "estilo": "English Brown Ale",
-  "color": "#8a4d1e",
-  "cerveceria": "Hércules",
-  "origen": "Querétaro",
-  "abv": "5.3%",
+  "nombre": "Noob Noob",
+  "estilo": "Berliner Weisse",
+  "color": "#cf8b7b",
+  "cerveceria": "Farland",
+  "origen": "Tijuana, B.C.",
+  "abv": "3.7%",
   "ibu": "",
-  "precioCh": 88,
-  "precioG": 110,
+  "precioCh": 110,
+  "precioG": 135,
   "badges": [],
-  "descripcion": "Corta la tarde con un clásico reconfortante de Querétaro. Destaca por sus notas limpias a avellana tostada, corteza de pan horneado y un sutil destello de caramelo oscuro. De cuerpo ligero, amargor bajo y un final seco que limpia el paladar en cada trago. Ideal para arrancar la sesión en el jardín.",
+  "descripcion": "Noob Noob de Farland es una Berliner Weisse de perfil ácido y baja graduación. Con 3.7% de alcohol, propone un trago ligero para quienes buscan una cerveza refrescante y distinta.",
   "num": 1,
-  "disponible": false
+  "disponible": true
  },
  {
   "nombre": "Dunkel",
@@ -47,19 +47,19 @@
   "disponible": false
  },
  {
-  "nombre": "Perro del Mar",
-  "estilo": "American IPA",
+  "nombre": "La Tribu",
+  "estilo": "Old School West Coast IPA",
   "color": "#d9951e",
-  "cerveceria": "Wendlandt",
-  "origen": "Ensenada, B.C.",
-  "abv": "7.5%",
+  "cerveceria": "Hércules",
+  "origen": "Querétaro",
+  "abv": "6.8%",
   "ibu": "",
-  "precioCh": 85,
-  "precioG": 110,
+  "precioCh": 120,
+  "precioG": 145,
   "badges": [],
-  "descripcion": "Una IPA robusta y aromática con un balance perfecto entre lúpulo y malta. Sus notas cítricas y florales hacen que sea una favorita entre los amantes de las cervezas intensas.",
+  "descripcion": "Ámbar cobriza, con notas de toronja, pino y resina sobre una base de caramelo y azúcar tostada. Los lúpulos Amarillo y Comet de Loza Farms le dan un amargor firme y persistente: una IPA de la vieja escuela con mucho carácter.",
   "num": 4,
-  "disponible": false
+  "disponible": true
  },
  {
   "nombre": "Pianito",

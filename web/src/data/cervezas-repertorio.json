@@ -1785,5 +1785,31 @@
   "precioG": 165,
   "badges": [],
   "descripcion": "De carácter maltoso, Santa’s Red reúne notas de caramelo y toffee con matices de avellana, chocolate y melaza. Una ale navideña de sabor profundo, para disfrutar despacio y descubrir sus distintos matices."
- }
+ },
+  {
+    "nombre": "Noob Noob",
+    "estilo": "Berliner Weisse",
+    "color": "#cf8b7b",
+    "cerveceria": "Farland",
+    "origen": "Tijuana, B.C.",
+    "abv": "3.7%",
+    "ibu": "",
+    "precioCh": 110,
+    "precioG": 135,
+    "badges": [],
+    "descripcion": "Noob Noob de Farland es una Berliner Weisse de perfil ácido y baja graduación. Con 3.7% de alcohol, propone un trago ligero para quienes buscan una cerveza refrescante y distinta."
+  },
+  {
+    "nombre": "La Tribu",
+    "estilo": "Old School West Coast IPA",
+    "color": "#d9951e",
+    "cerveceria": "Hércules",
+    "origen": "Querétaro",
+    "abv": "6.8%",
+    "ibu": "",
+    "precioCh": 120,
+    "precioG": 145,
+    "badges": [],
+    "descripcion": "Ámbar cobriza, con notas de toronja, pino y resina sobre una base de caramelo y azúcar tostada. Los lúpulos Amarillo y Comet de Loza Farms le dan un amargor firme y persistente: una IPA de la vieja escuela con mucho carácter."
+  }
 ]
